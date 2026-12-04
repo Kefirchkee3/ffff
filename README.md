@@ -26,7 +26,7 @@
  ⠀
  ⠀<p align="center">
  
-  <img width="388" height="692" alt="21425230973500" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
+  <img width="388" height="692" alt="21425230973500" src="https://i.pinimg.com/originals/dc/05/3b/dc053b0045d3c0fafe74352b46b9fbbe.gif" />
   </p>
 
 <br>
