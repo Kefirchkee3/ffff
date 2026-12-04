@@ -11,10 +11,7 @@
 
 
 <p align="center">
- <img width="640" height="320" alt="<img width="735" height="524" alt="c89d2a7fc4c82ffdf140e8171ecbeb62" src="<img width="404" height="150" alt="out" src="https://github.com/user-attachments/assets/3f1e786a-42b2-4ae4-9135-43283ebaeee1" />
-
-
-
+ <img width="640" height="320" alt="pinnsaver_726a6110925b15d50c29f09cf950f7cf" src="<img width="404" height="150" alt="out" src="https://github.com/user-attachments/assets/45034c5d-4bf5-4952-beb5-187ceab58ccc" />
 " />
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
