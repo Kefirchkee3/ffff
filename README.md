@@ -11,8 +11,9 @@
 
 
 <p align="center">
- <img width="640" height="320" alt="pinnsaver_726a6110925b15d50c29f09cf950f7cf" src="<img width="404" height="150" alt="out" src="https://github.com/user-attachments/assets/45034c5d-4bf5-4952-beb5-187ceab58ccc" />
-" />
+ 
+
+![ршр](path/to/animation.gif) path/to/animation.gif assets/demo.gif
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
  </p>
