@@ -11,7 +11,11 @@
 
 
 <p align="center">
- <img width="640" height="320" alt="<img width="735" height="524" alt="c89d2a7fc4c82ffdf140e8171ecbeb62" src="https://github.com/user-attachments/assets/97905631-200a-4870-ba94-287974c3b8a2" />
+ <img width="640" height="320" alt="<img width="735" height="524" alt="c89d2a7fc4c82ffdf140e8171ecbeb62" src="<img width="404" height="150" alt="out" src="https://github.com/user-attachments/assets/3f1e786a-42b2-4ae4-9135-43283ebaeee1" />
+
+
+
+" />
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
  </p>
