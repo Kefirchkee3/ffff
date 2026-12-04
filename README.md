@@ -6,7 +6,7 @@
 <table><tr><td> 
 
  $$\mathsf{\color{#e6dccd *.-⠀\color{#47000a}〈 \color{#e3b3c5}⠀↪︎⠀\color{#4f0727} so8 \color{#57042a} he/they⠀\color{#84092f} 8w7 \color{#ae0d3d} choleric \color{#b01132}c*h\color{#d1142f} ENFP \color{#d1142f}⠀༉⠀\color{#e31c24} ' \color{#d1142f}w2i\color{#d1142f}  Pansexual \color{#b01132} non-binary \color{#930a41}⠀ *-⠀\color{#47000a}〉\color{#e6dccd}⠀・}}$$
-
+  </td></tr></table> 
  
  ೀ ╰![Visitors](![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7)) ╮. ࿔
 
