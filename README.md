@@ -10,7 +10,7 @@
  ೀ ╰![Visitors](![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7)) ╮. ࿔
 
 <p align="center">
- <img width="640" height="320" alt="pinnsaver_726a6110925b15d50c29f09cf950f7cf" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
+ <img width="640" height="320" alt="pinnsaver_0cbd2b6b9b4ff88a02e8617d235d100d" />
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
  </p>
@@ -20,7 +20,7 @@
 <summary><b> M Y S W E E T Y !!!</b></summary> 
   *' My bbf !!! <a href="https://github.com/etoolivka">@etoolivka</a> - 
   
-  ⠀꧖ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" /> ᠀ 
+  ⠀꧖ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://i.pinimg.com/736x/19/60/99/1960996f7377b843682226fe64957eb3.jpg" /> ᠀ 
   
  ⠀
  ⠀
