@@ -12,7 +12,7 @@
 <p align="center">
  <img width="640" height="320" alt="pinnsaver_726a6110925b15d50c29f09cf950f7cf" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
  
- ᛝ Tell me your, $$\mathsf{\color{#b01132}n \color{#e31c24} a \color{#e31c24}m \color{#b01132}e}$$ ﻭ 
+ ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
  </p>
 
 
