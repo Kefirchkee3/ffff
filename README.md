@@ -1,6 +1,6 @@
 # $$\mathsf{\color{#ac9700}⠀⠀⠀⠀⠀⏖ \color{#00314a} ⠀ ꧖ \color{#310e00} \color{#675327}⠀ .⠀⠀𓏵 \color{#ceb607} ⠀ ⠀⠀⠀・ 🪇*⠀⠀\color{#ac9700}⠀⠀ ┊︎⠀\color{#310e00}⠀.\color{#00314a}⠀⠀᠀ \color{#ac9700}⠀⠀ ؄ \color{ceb607}⠀✧ }$$
 <p align="center"> 
-<img width="680" height="414" alt="Odysseyduo" src="https://i.pinimg.com/736x/07/06/99/070699c46dcf482bc3d876f5addc6a07.jpg" />
+<img width="690" height="415" alt="Odysseyduo" src="https://i.pinimg.com/736x/07/06/99/070699c46dcf482bc3d876f5addc6a07.jpg" />
  </p>
 <div align="center">
 <table><tr><td> 
