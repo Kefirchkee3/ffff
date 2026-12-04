@@ -11,7 +11,7 @@
 
 
 <p align="center">
- <img width="640" height="320" alt="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
+ <img width="640" height="320" alt="<img width="735" height="524" alt="c89d2a7fc4c82ffdf140e8171ecbeb62" src="https://github.com/user-attachments/assets/97905631-200a-4870-ba94-287974c3b8a2" />
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
  </p>
