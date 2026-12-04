@@ -4,7 +4,7 @@
  </p>
 <div align="center">
 <table><tr><td> 
-  $$\mathsf{\color{#e6dccd} *-'⠀\color{47000a}〈 \color{#e3b3c5}⠀↪⠀\color{#4f0727}so8 \color{#57042a}he/they⠀\color{#84092f}8w7 \color{#ae0d3d}choleric \color{#b01132}c*h \color{#d1142f}ENFP \color{#d1142f}⠀"⠀\color{#e31c24} -' \color{#d1142f}w2i \color{#d1142f}duo only!!! \color{#b01132}Pansexual \color{#930a41}non-binary \color{#790025}*-. \color{#730432}zodiac sign: Lion \color{#4f0727} b-day: 15thAugust\color{#e3b3c5}⠀''⠀\color{#47000a}〉\color{#e6dccd}⠀・}$$
+  $$\mathsf{\color{#e6dccd} *-'⠀\color{47000a}〈 \color{#e3b3c5}⠀↪⠀\color{##310e00} so8 \color{#310e00} he/they⠀\color{#84092f}8w7 \color{#ae0d3d}choleric \color{#b01132}c*h \color{#d1142f}ENFP \color{#d1142f}⠀"⠀\color{#e31c24} -' \color{#d1142f}w2i \color{#d1142f}duo only!!! \color{#b01132}Pansexual \color{#930a41}non-binary \color{#790025}*-. \color{#730432}zodiac sign: Lion \color{#4f0727} b-day: 15thAugust\color{#e3b3c5}⠀''⠀\color{#47000a}〉\color{#e6dccd}⠀・}$$
   </td></tr></table> 
  
  ೀ ╰![Visitors](![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7)) ╮. ࿔
