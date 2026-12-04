@@ -10,7 +10,7 @@
  ೀ ╰![Visitors](![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7)) ╮. ࿔
 
 <p align="center">
- <img width="640" height="320" alt="pinnsaver_0cbd2b6b9b4ff88a02e8617d235d100d" />
+ <img width="640" height="320" alt="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
  </p>
