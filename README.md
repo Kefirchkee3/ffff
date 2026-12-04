@@ -12,12 +12,12 @@
 <p align="center">
  <img width="640" height="320" alt="pinnsaver_726a6110925b15d50c29f09cf950f7cf" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
  
- ᛝ You call me, $$\mathsf{\color{#b01132}𝔫 \color{#e31c24} 𝔞 \color{#e31c24}𝔪 \color{#b01132}𝔢}$$ ﻭ 
+ ᛝ Tell me ur, $$\mathsf{\color{#b01132}𝔫 \color{#e31c24} 𝔞 \color{#e31c24}𝔪 \color{#b01132}𝔢}$$ ﻭ 
  </p>
 
 
   <details> 
-<summary><b> M Y S W E E T Y ?</b></summary> 
+<summary><b> M Y S W E E T Y !!!</b></summary> 
   ༺ My bbf !!! <a href="https://github.com/etoolivka">@etoolivka</a> ♡ 
   
   ⠀꧖ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" /> ᠀ 
@@ -26,7 +26,7 @@
  ⠀
  ⠀<p align="center">
  
-  <img width="388" height="692" alt="21425230973500" src="https://i.pinimg.com/originals/dc/05/3b/dc053b0045d3c0fafe74352b46b9fbbe.gif" />
+  <img width="388" height="692" alt="21425230973500" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" />
   </p>
 
 <br>
