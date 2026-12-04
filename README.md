@@ -7,8 +7,7 @@
   $$\mathsf{\color{#92bca4} *-'⠀\color{#92bca4}〈 \color{##92bca4}⠀↪⠀\color{#00314a} so8 \color{##00314a}  ︎ \color{##00314a}  '- \color{##00314a} he/they⠀\color{#675327}  8w7  \color{#675327}  ︎ \color{#675327}choleric \color{#675327}|-' \color{#ac9700}c*h \color{#ac9700}ENFP \color{#ceb607}⠀"⠀\color{#ceb607} -' \color{#00314a}w2i \color{#00314a}  ︎ \color{#00314a}duo only!!! \color{#ceb607}Pansexual \color{#ceb607}┊︎⠀\color{#ac9700} non-binary \color{#ac9700} *-. \color{#675327} zodiac sign: Lion \color{#675327} ⏖ \color{#00314a} b-day: 15th August \color{#92bca4}⠀''⠀\color{#92bca4}〉\color{#92bca4}・}$$
   </td></tr></table> 
  
- ೀ ╰ ![Visitors](<img src="https://visitor-badge.laobi.icu/badge?page_id=kefir&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7&query_only=true" alt="visitor badge"/>
-) ╮. ࿔
+ ೀ ╰ ![Visitors](![visitors](https://visitor-badge.laobi.icu/badge?page_id=kefir&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7&query_only=true)) ╮. ࿔
 
 
 <p align="center">
