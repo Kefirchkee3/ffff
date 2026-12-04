@@ -1,4 +1,4 @@
-# $$\mathsf{\color{#e6dccd}⠀⠀⠀⠀⠀⏖ \color{#ae0d3d} ⠀ ꧖ \color{#4d0b1f} \color{#f4b0c5}⠀ .⠀⠀𓏵 \color{#ad1e27} ⠀ ⠀⠀⠀・ 🪇*⠀⠀\color{#4d0b1f}⠀⠀ ┊︎⠀\color{#f4b0c5}⠀.\color{#8d2c3e}⠀⠀᠀ \color{#ae0d3d}⠀⠀ ؄ \color{#e6dccd}⠀✧ }$$
+# $$\mathsf{\color{#ac9700}⠀⠀⠀⠀⠀⏖ \color{#00314a} ⠀ ꧖ \color{#310e00} \color{#675327}⠀ .⠀⠀𓏵 \color{#ceb607} ⠀ ⠀⠀⠀・ 🪇*⠀⠀\color{#ac9700}⠀⠀ ┊︎⠀\color{#f4b0c5}⠀.\color{#8d2c3e}⠀⠀᠀ \color{#ae0d3d}⠀⠀ ؄ \color{#e6dccd}⠀✧ }$$
 <p align="center"> 
 <img width="680" height="414" alt="Odysseyduo" src="https://i.pinimg.com/736x/07/06/99/070699c46dcf482bc3d876f5addc6a07.jpg" />
  </p>
