@@ -30,9 +30,7 @@
  ⠀
  ⠀<p align="center">
  
-  <img alt="<img width="282" height="498" alt="out (1)" src="https://github.com/user-attachments/assets/5a6054b6-f809-424b-8b51-e71b6448f41f" />
-" />
-" />
+  <img alt="out (1)" src="https://github.com/user-attachments/assets/5a6054b6-f809-424b-8b51-e71b6448f41f" />
   </p>
 
 <br>
