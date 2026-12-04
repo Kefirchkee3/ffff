@@ -12,7 +12,7 @@
 
 <p align="center">
  
- <img width="640" height="320" src="<img width="404" height="150" alt="out" src="https://github.com/user-attachments/assets/d82bb014-e27d-41fd-8110-418d5a84edcf" />
+ <img src="<img width="404" height="150" alt="out" src="https://github.com/user-attachments/assets/d82bb014-e27d-41fd-8110-418d5a84edcf" />
 " />
  
  ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
