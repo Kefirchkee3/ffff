@@ -8,7 +8,7 @@
   </td></tr></table> 
  
  ೀ ╰ ![Birds Visitors](https://visitor-badge.laobi.icu/badge?page_id=kefir&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7&query_only=true)
- ╮. ࿔
+ ╮. ࿔ .
 
 
 <p align="center">
