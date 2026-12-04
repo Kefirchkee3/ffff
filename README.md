@@ -20,7 +20,7 @@
 <summary><b> M Y S W E E T Y ?</b></summary> 
   ༺ My bbf !!! <a href="https://github.com/etoolivka">@etoolivka</a> ♡ 
   
-  ⠀꧖ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://i.pinimg.com/736x/19/60/99/1960996f7377b843682226fe64957eb3.jpg" /> ᠀ 
+  ⠀꧖ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif" /> ᠀ 
   
  ⠀
  ⠀
